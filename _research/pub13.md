@@ -24,7 +24,7 @@ authors:
   - G. McArdle
 
 links:
-  # Publication: https://ieeexplore.ieee.org/document/11151371
+  Publication: https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc
   arXiv: https://arxiv.org/abs/2605.14939
   # Code: https://github.com/FusionComputingLab/freegsnke
   # Poster: /assets/docs/FPDT_poster.pdf
