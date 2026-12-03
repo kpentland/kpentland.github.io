@@ -27,7 +27,7 @@ authors:
   - A. Agnello
 
 links:
-  # Publication: https://ieeexplore.ieee.org/document/11151371
+  Publication: https://doi.org/10.1016/j.fusengdes.2026.116177
   arXiv: https://arxiv.org/abs/2608.26216
   # Code: https://github.com/FusionComputingLab/freegsnke
   # Poster: /assets/docs/FPDT_poster.pdf
