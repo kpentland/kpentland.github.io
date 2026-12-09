@@ -21,7 +21,7 @@ orcid: 0000-0001-9530-1890
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    My name is Kamran and I'm a computational scientist working in the plasma simulation group at the <a href="https://ccfe.ukaea.uk/" target="_blank">United Kingdom Atomic Energy Authority</a>.
+    My name is Kamran and I'm a senior computational scientist working in the plasma simulation group at the <a href="https://ccfe.ukaea.uk/" target="_blank">United Kingdom Atomic Energy Authority</a>.
   </p>
   <p>
     My current work involves developing and maintaining the in-house tokamak equilibrium modelling code <a href="https://github.com/FusionComputingLab/freegsnke" target="_blank">FreeGSNKE</a>.
@@ -68,7 +68,7 @@ education:
 experience:
 - name: United Kingdom Atomic Energy Authority (UKAEA)
   logo: /assets/images/ukaea.svg
-  position: Computational Scientist
+  position: Senior Computational Scientist
   date: Oct. 2023 - Present
 
 - name: University of Warwick
